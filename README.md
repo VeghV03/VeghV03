@@ -13,6 +13,7 @@ I own products from first-principles concepting through interactive prototypes, 
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[solarpunkbuzz.eth.limo](https://solarpunkbuzz.eth.limo)** | Designed and deployed Solar Punk's live website plus its conversational AI chat harness, guiding visitors to conceptualise ideas, mapping infrastructure fit, and booking meetings. | Web, AI Chat Harness, Swarm |
 | **[examined-design](https://github.com/VeghV03/examined-design)** | Open-source UX methodology, monograph, and single-file HTML prototype harness (`protolib`) with automated link/layout checks and light/dark verification for designing with LLMs. | JavaScript, Python, HTML/CSS |
 | **[morning-paper](https://github.com/VeghV03/morning-paper)** | Autonomous daily AI newspaper edited each morning by Claude via structured editorial prompt skills, cross-lingual story clustering, and programmatic museum-archive cover posters. | Python, Claude Skills, Embeddings |
 | **[paper-reader](https://github.com/VeghV03/paper-reader)** | Encrypted, offline-first mobile web reader for Morning Paper with monochrome editorial typography, highlights, and daily word games. | JavaScript, HTML/CSS |
