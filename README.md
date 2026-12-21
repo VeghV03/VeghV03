@@ -1,6 +1,6 @@
 ### Valentin Végh
 
-**Product Designer, UX Architect & AI Prototyper** · Budapest, Hungary  
+**Product Designer, UX Architect & Prototyper** · Budapest, Hungary  
 [LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
 
 I own products from first-principles concepting through interactive prototypes, tuned LLM workflows, Jira specs and engineering handoff. MA student in **Cognitive Psychology** at ELTE, studying how fluent AI explanations shape human belief and trust.
