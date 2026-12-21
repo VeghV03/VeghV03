@@ -5,19 +5,20 @@
 **Product Designer, UX Architect & Prototyper** · Budapest, Hungary  
 [LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
 
-I own products from first-principles concepting through interactive prototypes, tuned LLM workflows, Jira specs and engineering handoff. MA student in **Cognitive Psychology** at ELTE, studying how fluent AI explanations shape human belief and trust.
+I design products from the first idea through working prototypes, agentic systems, Jira stories, developer handoff, and collaboration with QA. MA student in **Cognitive Psychology** at ELTE, studying how confident AI explanations shape human trust and judgment.
 
 ---
 
-#### Selected Public Builds
+#### Selected Public Work
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[solarpunkbuzz.eth.limo](https://solarpunkbuzz.eth.limo)** | Designed and deployed Solar Punk's live website plus its conversational AI chat harness, guiding visitors to conceptualise ideas, mapping infrastructure fit, and booking meetings. | Web, AI Chat Harness, Swarm |
-| **[examined-design](https://github.com/VeghV03/examined-design)** | Open-source UX methodology, monograph, and single-file HTML prototype harness (`protolib`) with automated link/layout checks and light/dark verification for designing with LLMs. | JavaScript, Python, HTML/CSS |
-| **[morning-paper](https://github.com/VeghV03/morning-paper)** | Autonomous daily AI newspaper edited each morning by Claude via structured editorial prompt skills, cross-lingual story clustering, and programmatic museum-archive cover posters. | Python, Claude Skills, Embeddings |
-| **[paper-reader](https://github.com/VeghV03/paper-reader)** | Encrypted, offline-first mobile web reader for Morning Paper with monochrome editorial typography, highlights, and daily word games. | JavaScript, HTML/CSS |
-| **[x4r](https://github.com/VeghV03/x4r)** | Custom C++ e-ink firmware turning the Xteink X4 (ESP32-C3) into a daily Claude-edited newspaper and spaced-repetition book reader. | C++, PlatformIO, Python |
+| **[solarpunkbuzz.eth.limo](https://solarpunkbuzz.eth.limo)** | Designed and deployed Solar Punk's live website plus an AI chat tool where visitors shape ideas, see how our tools help, and book meetings. | Web, AI Chat Tool, Swarm |
+| **Brand Explainer Videos** ([ex. 1](https://lnkd.in/p/d364epbC) · [ex. 2](https://lnkd.in/p/dtJ2265Y) · [ex. 3](https://lnkd.in/p/d3dfHrVy)) | AI-assisted video pipeline producing 8+ English product videos for X and LinkedIn with strict brand style, custom visual effects, and timed voiceovers. | JavaScript (Remotion), Python |
+| **[examined-design](https://github.com/VeghV03/examined-design)** | Open-source guide and single-file HTML prototype tool for designing with AI. Tracks every change, catches broken links and layout issues, and checks light and dark screens. | JavaScript, Python, HTML/CSS |
+| **[morning-paper](https://github.com/VeghV03/morning-paper)** | Daily AI-edited newspaper driven by structured Claude prompt rules, grouping news across languages and generating daily cover posters. | Python, Claude, Embeddings |
+| **[paper-reader](https://github.com/VeghV03/paper-reader)** | Private, offline-first phone web reader for Morning Paper with clean typography, highlights, and daily word games. | JavaScript, HTML/CSS |
+| **[x4r](https://github.com/VeghV03/x4r)** | Custom C++ e-ink firmware turning the Xteink X4 (ESP32-C3) into a daily AI-edited newspaper and spaced-repetition book reader. | C++, PlatformIO, Python |
 
 <p align="center">
   <a href="https://github.com/VeghV03/examined-design">
@@ -38,4 +39,4 @@ I own products from first-principles concepting through interactive prototypes, 
 
 #### Speaking & Focus
 - **Talk (Apr 2026, BME / CryptoMondays Budapest):** *"Beyond Prompting: Why Designing AI Behavior is the Ultimate Competitive Moat"*
-- **Stack:** Claude / Claude Code, GPT-4 / OpenAI, MCP, Figma, interactive HTML/CSS prototyping, React, TypeScript, Python, Remotion, Jira
+- **Stack:** Claude / Claude Code, MCP, agentic systems, Figma, HTML/CSS prototyping, React, TypeScript, JavaScript, Python, Remotion, Jira
