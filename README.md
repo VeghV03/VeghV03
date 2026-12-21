@@ -3,7 +3,7 @@
 **Product Designer, UX Architect & AI Prototyper** · Budapest, Hungary  
 [LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
 
-I own products from first-principles concepting through interactive prototypes, tuned LLM workflows, Jira specs, engineering handoff, and QA. Currently Product Designer & UX Architect at **Solar Punk Ltd** (Solar Punk Pages, Solar Punk Payments, Swarm Desktop, and an AI-assisted Remotion video engine) and MSc student in **Cognitive Psychology** at ELTE, studying how fluent AI explanations shape human belief and trust.
+I own products from first-principles concepting through interactive prototypes, tuned LLM workflows, Jira specs and engineering handoff. MA student in **Cognitive Psychology** at ELTE, studying how fluent AI explanations shape human belief and trust.
 
 ---
 
