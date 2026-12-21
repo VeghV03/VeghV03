@@ -1,5 +1,7 @@
 ### Valentin Végh
 
+**UX Lead @ Solar Punk Ltd.
+
 **Product Designer, UX Architect & Prototyper** · Budapest, Hungary  
 [LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
 
