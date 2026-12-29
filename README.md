@@ -3,7 +3,7 @@
 **UX Lead @ Solar Punk Ltd.**
 
 **Product Designer, UX Architect & Prototyper** · Budapest, Hungary  
-[LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
+[Portfolio](https://veghv03.github.io/) · [LinkedIn](https://www.linkedin.com/in/valentinvegh/) · [Email](mailto:valentinvegh0724@gmail.com)
 
 I design products from the first idea through working prototypes, agentic systems, Jira stories, developer handoff, and collaboration with QA. MA student in **Cognitive Psychology** at ELTE, studying how confident AI explanations shape human trust and judgment.
 
@@ -13,6 +13,7 @@ I design products from the first idea through working prototypes, agentic system
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Portfolio & Case Studies](https://veghv03.github.io/)** | Full process case studies on AI-native tools, prototype verification, and multi-surface design. | HTML, CSS, JavaScript |
 | **[solarpunkbuzz.eth.limo](https://solarpunkbuzz.eth.limo)** | Designed and deployed Solar Punk's live website plus an AI chat tool where visitors shape ideas, see how our tools help, and book meetings. | Web, AI Chat Tool, Swarm |
 | **Brand Explainer Videos** ([ex. 1](https://lnkd.in/p/d364epbC) · [ex. 2](https://lnkd.in/p/dtJ2265Y) · [ex. 3](https://lnkd.in/p/d3dfHrVy)) | AI-assisted video pipeline producing 8+ English product videos for X and LinkedIn with strict brand style, custom visual effects, and timed voiceovers. | JavaScript (Remotion), Python |
 | **[examined-design](https://github.com/VeghV03/examined-design)** | Open-source guide and single-file HTML prototype tool for designing with AI. Tracks every change, catches broken links and layout issues, and checks light and dark screens. | JavaScript, Python, HTML/CSS |
@@ -39,4 +40,4 @@ I design products from the first idea through working prototypes, agentic system
 
 #### Speaking & Focus
 - **Talk (Apr 2026, BME / CryptoMondays Budapest):** *"Beyond Prompting: Why Designing AI Behavior is the Ultimate Competitive Moat"*
-- **Stack:** Claude / Claude Code, MCP, agentic systems, Figma, HTML/CSS prototyping, React, TypeScript, JavaScript, Python, Remotion, Jira
+- **Stack:** Claude / Claude Code, MCP, agentic systems, Figma, HTML/CSS prototyping, React, Next.js, TypeScript, JavaScript, Node.js, Python, Remotion, Jira
